@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffeaf2">
+  <title>For Chinki ♡ A Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="cloud cloud-one"></span><span class="cloud cloud-two"></span>
+    <span class="sparkle s1">✦</span><span class="sparkle s2">✧</span>
+    <span class="sparkle s3">♡</span><span class="sparkle s4">✦</span>
+  </div>
+  <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">a little world for <b>Chinki</b> <span>♡</span></div>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="Pause background music">♫ <span>Music starting…</span></button>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="scene active" id="scene-intro" data-scene="0">
+      <div class="scene-inner intro-card">
+        <div class="mini-label"><span class="dot"></span> SOMEONE SPECIAL HAS A SURPRISE FOR YOU</div>
+        <div class="big-bow">🎀</div>
+        <p class="script-line">Hey, Chinki...</p>
+        <h1>Today is not<br>an ordinary day<span class="pink">.</span></h1>
+        <p class="lead">A little world, made just for you.<br>There are surprises waiting inside. 👀</p>
+        <button class="main-btn" data-next="1">🔐 Unlock the surprise <span>→</span></button>
+        <div class="bottom-doodle">♡ &nbsp; ✦ &nbsp; ♡ &nbsp; ✦ &nbsp; ♡</div>
+      </div>
+    </section>
+
+    <!-- SURPRISE 1: GIFT -->
+    <section class="scene" id="scene-gift" data-scene="1">
+      <div class="scene-inner">
+        <div class="step-label">SURPRISE 1 <i></i> 8</div>
+        <p class="script-line">A little something for you</p>
+        <h2>Your first <span class="pink">surprise!</span></h2>
+        <p class="lead">Something special is waiting inside this gift...</p>
+        <button class="gift-wrap" id="giftBtn" aria-label="Open the gift">
+          <span class="gift-glow"></span><span class="gift-bow">🎀</span>
+          <span class="gift-box">🎁</span>
+          <span class="gift-hint">TAP TO OPEN</span>
+        </button>
+        <div class="reveal-note hidden" id="giftReveal">
+          <div class="reveal-icon">💖</div>
+          <h3>You found it!</h3>
+          <p>This is only the beginning. You deserve all the little joys in the world, Chinki!</p>
+          <button class="main-btn" data-next="2">Open the next surprise <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SURPRISE 2: MEMORIES -->
+    <section class="scene" id="scene-memories" data-scene="2">
+      <div class="scene-inner wide">
+        <div class="step-label">SURPRISE 2 <i></i> 8</div>
+        <p class="script-line">Little moments, big feelings</p>
+        <h2>A little <span class="pink">memory lane</span> 📸</h2>
+        <p class="lead">Every special person deserves special memories.</p>
+        <div class="memory-grid">
+          <figure class="polaroid tilt-left"><img src="images/photo1.jpeg" alt="Memory one"><figcaption>♡ A beautiful memory</figcaption><span class="photo-fallback">Add photo1.jpg</span></figure>
+          <figure class="polaroid tilt-right"><img src="images/photo2.png" alt="Memory two"><figcaption>✦ A moment to remember</figcaption><span class="photo-fallback">Add photo2.jpg</span></figure>
+          <figure class="polaroid tilt-left"><img src="images/photo3.png" alt="Memory three"><figcaption>♡ Forever special</figcaption><span class="photo-fallback">Add photo3.jpg</span></figure>
+        </div>
+        <p class="memory-note">These photos hold beautiful memories...<br>and I hope we make a million more. ❤️</p>
+        <button class="main-btn" data-next="3">There's more <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- SURPRISE 3: LETTER -->
+    <section class="scene" id="scene-letter" data-scene="3">
+      <div class="scene-inner">
+        <div class="step-label">SURPRISE 3 <i></i> 8</div>
+        <p class="script-line">Something from my heart</p>
+        <h2>A secret <span class="pink">message</span> 💌</h2>
+        <button class="envelope-button" id="envelopeBtn" aria-label="Open secret letter">
+          <span class="envelope-heart">♡</span><span class="envelope-emoji">💌</span>
+          <small>OPEN ME</small>
+        </button>
+        <p class="lead">Click the envelope to reveal a little message...</p>
+        <article class="letter-card hidden" id="secretLetter">
+          <div class="letter-stamp">♡</div>
+          <h3>Dear Chinki,</h3>
+          <p>Happy Birthday, meri favourite person! ❤️</p>
+          <p>Ho sakta hai main har baar perfect words na bol paun, but I hope tumhe hamesha feel ho ki you are loved, valued aur appreciated.</p>
+          <p>Tumhari smile, tumhara cute sa pagalpan aur tumhara hona — these little things make ordinary days beautiful.</p>
+          <p>Ami tor jonno kichu korte pailam na tok nijer kashe rakhte parlam na, nijer promise pura korte parlam na, aitar saja ami nijeke dibo chinta koris na, dear Joya. 🧸</p>
+          <p class="letter-sign">Lots of love,<br><b>Raj ♡</b></p>
+        </article>
+        <button class="main-btn hidden" id="letterNext" data-next="4">There's more love <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- SURPRISE 4: WISHES -->
+    <section class="scene" id="scene-wishes" data-scene="4">
+      <div class="scene-inner">
+        <div class="step-label">SURPRISE 4 <i></i> 8</div>
+        <p class="script-line">If I could wish you anything...</p>
+        <h2>Things I wish <span class="pink">for you</span></h2>
+        <div class="wish-cloud">
+          <div class="wish-chip chip-one">💗 Happiness</div>
+          <div class="wish-chip chip-two">🌟 Power</div>
+          <div class="wish-chip chip-three">🦋 Confidence</div>
+          <div class="wish-chip chip-four">✈️ Adventures</div>
+          <div class="wish-chip chip-five">🌈 Peace</div>
+          <div class="wish-chip chip-six">🥰 Endless love</div>
+        </div>
+        <p class="lead">You deserve every beautiful thing life has to offer.</p>
+        <button class="main-btn" data-next="5">Something sweet <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- SURPRISE 5: CAKE -->
+    <section class="scene" id="scene-cake" data-scene="5">
+      <div class="scene-inner">
+        <div class="step-label">SURPRISE 5 <i></i> 8</div>
+        <p class="script-line">Make a wish, birthday girl</p>
+        <h2>Time for <span class="pink">cake!</span> 🎂</h2>
+        <p class="lead">Close your eyes, make your biggest wish...</p>
+        <div class="cake-art" id="cakeArt">
+          <div class="cake-candle"><span class="candle-flame"></span></div>
+          <div class="cake-top">♡ &nbsp; ♡ &nbsp; ♡</div>
+          <div class="cake-body"><span>HAPPY DAY</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="cake-message" id="cakeMessage">Ready? Take a deep breath and make a wish. ✨</p>
+        <button class="main-btn" id="wishBtn">🕯️ Make my wish</button>
+        <button class="main-btn hidden" id="cakeNext" data-next="6">Look what happens next <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- SURPRISE 6: FIREWORKS -->
+    <section class="scene fireworks-scene" id="scene-fireworks" data-scene="6">
+      <div class="firework-stars" id="fireworkStars"></div>
+      <div class="scene-inner">
+        <div class="step-label light">SURPRISE 6 <i></i> 8</div>
+        <p class="script-line light-script">The universe is celebrating you</p>
+        <h2 class="white-title">Look <span>up!</span> ✨</h2>
+        <p class="lead light-copy">Your wish has been sent to the universe...<br>Let's make the sky sparkle for you.</p>
+        <div class="firework-display" id="fireworkDisplay"><span>✦</span><span>✧</span><span>✦</span><span>✺</span><span>✧</span></div>
+        <button class="main-btn bright-btn" id="fireworkBtn">🎆 Launch fireworks</button>
+        <button class="main-btn bright-btn hidden" id="fireworkNext" data-next="7">One final surprise <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="scene final-scene" id="scene-final" data-scene="7">
+      <div class="final-decor">✦　♡　✧　♡　✦</div>
+      <div class="scene-inner">
+        <p class="script-line">For the girl who makes life sweeter</p>
+        <div class="final-crown">👑</div>
+        <p class="final-kicker">TODAY IS ALL ABOUT YOU</p>
+        <h1 class="final-title">Happy<br><span>Birthday</span><br>Chinki! 💗</h1>
+        <p class="final-message">May your life be filled with endless happiness,<br>unforgettable memories and beautiful adventures.</p>
+        <div class="final-promises">
+          <span>🌟 YOU ARE SPECIAL</span>
+          <span>🎁 YOU ARE LOVED</span>
+          <span>❤️ YOU DESERVE THE BEST</span>
+        </div>
+        <p class="final-sign">With all my love — Raj ♡</p>
+        <button class="restart-btn" id="restartBtn">↻ Experience the surprises again</button>
+        <p class="made-by">Made with love, by Raj ♡</p>
+      </div>
+    </section>
+
+
+  </main>
+
+  <div class="progress" id="progress" aria-label="Surprise progress">
+    <span class="progress-fill" id="progressFill"></span>
+  </div>
+
+  <audio id="bgMusic" autoplay loop preload="auto">
+    <source src="images/music1.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
